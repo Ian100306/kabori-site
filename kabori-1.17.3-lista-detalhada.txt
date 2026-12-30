@@ -1,0 +1,41 @@
+KABORI 1.17.3 — LISTA DETALHADA
+================================
+
+PARTE 1 — O QUE VOCÊ PEDIU PARA ADICIONAR
+-----------------------------------------
+1. Bandeiras dos estados do Brasil e do Distrito Federal no painel de emojis, logo atrás da bandeira do Brasil, em ordem alfabética, usando as imagens que você fez, recortadas sem redesenhar.
+2. Bandeira hétero junto das bandeiras LGBTQIA+, usando a imagem que você fez, no mesmo tamanho de todas as outras bandeiras.
+3. Emoji do próprio Kabori no nome de exibição (Editar perfil e cadastro), com o painel completo, incluindo as bandeiras — igual no Android, iOS, Windows, Linux, MacBook e web.
+4. Fundo do perfil editável: imagem ou GIF de qualquer tamanho na parte de cima do perfil; quem visita seu perfil vê seu fundo, e no perfil do amigo aparece o fundo dele, sem a parte de editar.
+5. Curtir status com qualquer emoji do aplicativo, com botão de curtir do lado esquerdo e botãozinho de coração um pouquinho em cima.
+6. Balãozinho de curtida no status: bolinha com a foto (ou GIF) de quem curtiu e coraçãozinho no canto, para quem tem a pessoa adicionada; para quem não tem, só coração e númerozinho do lado esquerdo.
+7. Bloquear pessoa bem visível: no perfil da pessoa, no menu da conversa e nas Configurações.
+8. Ver quem olhou seu status: nome, foto e hora de quem olhou, só para o dono do status.
+9. Modo gamer melhorado: bolinha sobre o jogo piscando quando chega mensagem — rápido e por pouco tempo se for de outro aplicativo, devagar e por mais tempo se for do Kabori; opções separadas de bolinha, mensagens quietas, economizar no vídeo e priorizar a voz.
+10. Atalho do Kabori na área de trabalho e no menu Iniciar ao instalar no Windows; entrada no menu no Linux; aplicativo nos Aplicativos/Launchpad no MacBook.
+11. Transmitir tela na chamada de vídeo (já entrou na 1.17.2 e continua).
+12. Aplicativo se adaptando a qualquer aparelho, qualquer largura e qualquer DPI: celular, tablet e computador sem cortar nada.
+
+PARTE 2 — O QUE VOCÊ PEDIU PARA AJEITAR
+---------------------------------------
+1. Bandeiras dos estados reconhecíveis e fiéis às suas imagens (RJ, RN, CE, SC e todas), sem redesenho estranho.
+2. Bandeira hétero no mesmo tamanho das outras.
+3. Ao clicar numa bandeira, aparecer a bandeirinha desenhada na caixa de escrever e na prévia da conversa — nunca código nem nome escrito.
+4. Tema Brasileiro verde, amarelo e azul de verdade; amostras dos temas honestas (Vinho com creme e Noite azul sem cor fantasma); cor de destaque livre para personalizar do jeito que quiser.
+5. Barra de gravação de áudio profissional sem diminuir, igual no telefone e no computador.
+6. Ligação separada: chamada normal em tela cheia grande com nome e foto de perfil de quem liga; chamada de vídeo só com a notificaçãozinha de cima, com opção nas Configurações para deixar a de vídeo em tela grande. Nunca os dois juntos.
+7. Virar a câmera funcionando frente/trás em quem tem duas câmeras; o botão não aparece em aparelho com uma câmera só.
+8. Figurinha sem balão gigante e sem frase dentro.
+9. Ligação pelo computador funcionando, voz e vídeo, no Windows, Linux e MacBook.
+10. Tela no tablet sem cortar: arquivados, status, conversas e botão laranja com ícone aparecendo direitinho.
+11. Grupo sem mexer: você aprovou como está, então nada do grupo foi alterado nesta rodada.
+
+PARTE 3 — BUGS PROCURADOS E CORRIGIDOS NA VERIFICAÇÃO FINAL
+-----------------------------------------------------------
+(Fora da lista acima, como você pediu: só os bugs da caça.)
+1. Sessão revogada (sair, trocar senha, recuperar, excluir conta) continuava recebendo tudo pelo tempo real — agora cai na hora.
+2. Os dois lados ligando a câmera/tela ao mesmo tempo podia congelar a chamada — agora um lado desfaz a oferta e a chamada continua.
+3. A mesma mensagem podia virar duas notificações no Android — agora é uma só.
+4. Moderador de cargo baixo conseguia expulsar, banir, castigar e reordenar cargo de quem está acima — agora a hierarquia manda.
+
+Verificação: suíte completa de testes rodada 4 vezes depois da última correção, tudo verde. Código publicado no repositório do Kabori; instaladores saem pelo robô de lançamentos.
