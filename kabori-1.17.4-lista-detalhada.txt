@@ -1,0 +1,38 @@
+KABORI 1.17.4 — LISTA DETALHADA
+================================
+
+PARTE 1 — O QUE VOCÊ PEDIU PARA ADICIONAR
+-----------------------------------------
+1. Logo nova 3D como principal do aplicativo por fora: ícone do Android, computador e atualização.
+2. Logo 2D com o nome dentro do aplicativo: abertura, telas de entrada e topo das conversas, sem fundo branco atrás.
+3. Logo menorzinha 2D branca nos topos de Status, Chamadas e Configurações.
+4. Logo cinza na tela bloqueada e nas notificações, igual aos aplicativos cinza do seu print.
+5. Ao clicar na foto de perfil da pessoa, duas opções: Ver foto ou Ver perfil, mostrando foto, nome, identificador e descrição.
+6. Cor da letra do perfil escolhível, com cores prontas e outra cor livre, para ler nome, identificador e recado sobre qualquer fundo.
+7. Nome editável em cima da busca de emojis, para colocar o cursor e inserir emoji ou bandeirinha na frente, no meio ou atrás do nome.
+8. Prévia grande do fundo do perfil, para enxergar direito antes de salvar.
+9. Botão GIF da internet, para colar o link direto de um GIF animado.
+10. Botão GIF que já tenho, para escolher um GIF do telefone ou do computador.
+11. Reação da mensagem com botão de mais: menu com 5 emojis e um botão + que abre todos os emojis do Kabori, inclusive bandeirinhas, para reagir com qualquer um — até cavalo.
+12. Colar foto ou vídeo no chat, no computador e no telefone, mostrando a prévia antes de enviar; colando várias, uma prévia por vez.
+13. Identificador criado sozinho no cadastro, do nome da pessoa, tudo em letra minúscula: por exemplo, Francisco vira @francisco_15. É único, só daquela pessoa, e não pode ser trocado depois.
+
+PARTE 2 — O QUE VOCÊ PEDIU PARA AJEITAR
+---------------------------------------
+1. Câmera refeita e bonita: modos Foto e Vídeo separados e claros, botão de tirar foto, gravar e parar sem confusão.
+2. Clicar de novo não começa a gravar sem querer nem deixa preso no modo vídeo: tocar no botão gravando para a gravação.
+3. Flash funcionando: quando o aparelho tem flash da câmera, usa ele; quando não tem, usa o flash da tela, sem botão apagado.
+4. Câmera do computador funcionando no Windows, Linux e MacBook, com tentativas de permissão e webcam frontal sem travar.
+5. Curtir status mostrando os emojis para escolher, inclusive as bandeirinhas, em vez de só o texto da caixa.
+6. Botões do fundo do perfil e dos GIFs refeitos, maiores e organizados.
+7. Identificador exclusivo travado na edição do perfil, como um ID único.
+8. Tema Brasileiro das três cores ajeitado: verde, amarelo e azul de verdade, sem o fundo azul bugado.
+9. Status e chamadas conferidos com as logos novas: topo do Status com logo 2D, chamada de voz em tela cheia com foto e nome, vídeo com notificaçãozinha, e avatar da chamada/status sem abrir janela por cima.
+10. Bandeirinha desenhada sempre, em todo lugar: nome no cartão de status, membros do grupo, pedidos de amizade, descrição, reação e notificação — nunca aparece o código escrito para ninguém.
+11. K/KK ajeitado e maior: um K grande e um K pequenininho, cinza, e verde quando a pessoa lê — o aviso de leitura agora é enviado de verdade ao abrir e ver a conversa.
+12. Mensagens sempre na ordem certa do horário, sem a última aparecer em cima das anteriores.
+13. Dentro da conversa não marca não lida: ao sair, a conversa fica lida, sem selinho errado.
+14. Grupo sem mexer, como você aprovou.
+15. Clicar ou segurar uma mensagem mostra a própria mensagem no topo do menu, antes de Responder, Encaminhar, Editar e Apagar — vale para texto, foto, vídeo, áudio, figurinha, documento, localização e enquete; foto/vídeo de visualização única continua sem mostrar o conteúdo, só o aviso. Apagar e Encaminhar também mostram a mensagem escolhida.
+
+Verificação: caça a bugs feita mais de três vezes e suíte completa de 61 arquivos rodada 4 vezes depois da última correção (menu da mensagem mostrando a mensagem), tudo verde nas 4 rodadas. APK local recompilado e conferido com as logos novas e com a correção do menu. Lançamento autorizado pelo Ian.
