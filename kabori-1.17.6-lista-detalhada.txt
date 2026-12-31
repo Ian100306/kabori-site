@@ -1,0 +1,37 @@
+KABORI 1.17.6 (beta) - LISTA DETALHADA
+31/12/2026
+
+O QUE FOI ADICIONADO
+- Armazenamento e dados nas Configurações: liberar espaço, backup de conversas, uso de rede, usar menos dados em ligações, qualidade da mídia, qualidade do download automático, baixar mídia em dados móveis/Wi-Fi/roaming e guardar meus status depois de 24 horas.
+- Liberar espaço de armazenamento: quanto o Kabori usa neste aparelho, barra proporcional, Encaminhados com frequência, Maior do que 5 MB, busca, filtros Tudo/Conversas/Grupos/Status, conversas e grupos por tamanho, Mostrar tudo, gerenciar downloads e limpar todos os dados do app.
+- Dentro de uma conversa ou grupo no armazenamento: grade de fotos, vídeos, áudios, documentos e figurinhas com tamanho e duração, selecionar tudo, apagar selecionados, apagar todas as mídias ou a conversa inteira daqui. Os três tracinhos ordenam por Maior, Mais recente e Mais antiga.
+- Ver a foto ou o vídeo grande antes de apagar, com nome, tamanho e data, para ninguém ficar perdido na limpeza.
+- Status separado das conversas no armazenamento: status de outras pessoas, meus status ativos e meus status guardados, cada um no seu lugar.
+- Botão Baixar no status da outra pessoa: guarda a foto ou o vídeo nos downloads do aparelho, mesmo depois das 24 horas.
+- Mensagens temporárias de verdade: desligado, 24 horas, 7 dias ou 90 dias, padrão para conversas novas e em cada conversa ou grupo.
+- Backup de conversas: exportar arquivo e restaurar na mesma conta, sem levar senha nem acesso da conta.
+- Configurações de ligação: escolher o microfone (automático ou o que a pessoa quiser), anti-ruído, tirar o eco e volume automático. Trocar de microfone no meio da ligação troca na hora, sem cair.
+- Links clicáveis: qualquer endereço começando com https, http ou www vira link de verdade, inclusive YouTube, na mensagem, na legenda, na citação, no status e na busca.
+- Áudio em sequência: no PV terminou um áudio, entra o próximo da mesma pessoa, pulando o seu no meio; no grupo roda o de todo mundo como fileira.
+- Ícone novo do aplicativo, a imagem inteira no tamanho certo, sem cortar a pontinha do balão.
+
+O QUE FOI AJEITADO
+- Perfil tocando na foto igual ao perfil completo: fundo/banner (inclusive GIF), bandeirinhas e emoji no nome, @ e recado. Sem os botões Mensagem/Voz/Vídeo nesse caminho; eles ficam no perfil aberto pela conversa.
+- Bandeirinha colada no nome, como se fosse uma letra, na lista, nos arquivados, no topo da conversa, no perfil, no status e na chamada.
+- Quadradinho de arquivar status com contraste invertido: preto na tela clara, branco na tela escura, com borda laranja fina.
+- Arrastar entre Conversas, Status e Chamadas seguindo o dedo, com a tela vizinha entrando junto e retorno suave ao soltar.
+- Perfil da conversa sem duplicar ligação: ficam só os botões Mensagem, Voz e Vídeo do cartão; saíram os itens Chamada de voz e Chamada de vídeo de baixo.
+- Modo gamer aparece na hora ao ligar ou desligar, com as etapas bolhinha, mensagens quietas, priorizar a voz e economizar no vídeo, sem sair e voltar das configurações.
+- Abertura devagar: o nome aparece crescendo, depois entra a logo com o nome embaixo, e então o aplicativo abre.
+- Mensagens atualizando bem mais rápido ao abrir: a tela desenha na hora, a conversa aberta baixa primeiro e as outras em paralelo, só a página recente.
+- Fundo/banner do perfil aparecendo para as outras pessoas, inclusive GIF, também para amigo sem conversa e na busca.
+- Link abrindo fora do Kabori no Android, sem prender a tela do aplicativo.
+- Baixar status, backup e arquivos salvando de verdade nos Downloads do Android, com confirmação.
+- Sincronização sem buraco no meio do histórico e sem misturar mídia de uma conta com outra no mesmo aparelho.
+- Segurança: ninguém apaga a foto, o fundo ou o status de outra pessoa referenciando o arquivo dela; quem foi expulso do grupo não envia mais; perfil com foto e fundo juntos salva inteiro.
+- Caça de bugs extra antes de lançar: bandeira em maiúscula desenhando, descrição do próprio perfil com bandeirinha, link com porta e apóstrofo clicável, áudio sem onda mantendo a duração, câmera do modo gamer voltando ao desligar, microfone com nome estranho sem quebrar o clique, anti-ruído aplicando mesmo quando o aparelho recusa parte das opções, backup restaurando as opções de gamer e áudio, ícone do iPhone sem fundo preto, abertura escura para quem usa tema escuro, link .apk de outra pessoa não virando atualização, selinho de não lida baixando quando leu em outro aparelho, status vencido limpando a mídia do cofre e limites contra varredura de contas no login e na recuperação de senha.
+- Servidor proxy continua desativado com explicação, porque o Kabori ainda não tem proxy próprio. Nada de interruptor de mentira.
+
+OBSERVAÇÃO
+- Fundo de perfil que já estava cortado no servidor se cura quando a pessoa salvar o perfil de novo depois desta atualização.
+- Só o aparelho de verdade prova ícone na tela inicial, microfone trocando na ligação, download caindo nos Downloads e o ritmo da abertura.
