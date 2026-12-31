@@ -1,0 +1,101 @@
+KABORI — BETA 1.17.7
+Mesma versão em tudo: telefone, computador e web têm o mesmo número.
+Só a forma do computador é diferente. Android, iOS e Safari no iPhone
+continuam iguais ao telefone; se a pessoa ligar o modo computador no
+telefone, aí sim aparece a forma de computador.
+
+============================================================
+ADICIONADO
+============================================================
+
+COMPUTADOR / WEB
+- Forma de computador única e bonita: grupos em fileira horizontal no
+  topo, com nome embaixo, selinho de não lidas e destaque laranja no
+  grupo selecionado.
+- Botão + para criar grupo, na fileira do topo.
+- Logo do Kabori sozinha ao lado dos grupos, sem nome: clicou nela,
+  ela acende laranja e abre a parte dos amigos; entrou num grupo, ela
+  apaga e fica cinza.
+- Parte dos amigos: abas Disponível, Todos, Pendentes e Adicionar
+  amigo; Amigos e Solicitações de mensagens com selinho de pedido de
+  amizade.
+- Ainda em estudo, Loja e Missões aparecem visíveis, mas ninguém
+  consegue entrar ainda. Quando Missões existir, o símbolo vai ser um
+  livrinho.
+- Lista de conversas de um lado, conversa aberta no meio, coluna
+  Ativo agora / membros do grupo do outro lado e perfil embaixo.
+- Só está escrito "Computador"; na web, "Computador · Web".
+- Ligação no computador em escala normal, nada gigante: cartão de quem
+  fala pulsando, selo AO VIVO, tela compartilhada, convidar para voz,
+  atividade ainda em estudo, escolha de microfone com anti-ruído e
+  escolha de câmera dentro da ligação, própria imagem escondida com o
+  botão Me ver.
+- Botão Voltar na ligação do computador: a ligação fica menorzinha,
+  flutuando no canto, sem desligar, e a pessoa volta a usar o Kabori.
+  Clicar na telinha menor volta para a ligação grande.
+- Na telinha menor: se alguém estiver transmitindo a tela, ela mostra
+  a transmissão pequenininha; se ninguém transmite, mostra quem está
+  falando; duas falando mostram as duas, e assim por diante.
+- Mensagem nova no computador: o ícone na barra de tarefas pisca com
+  brilho azul vivo até abrir. No Windows pisca e ganha selinho azul;
+  no Mac pula no Dock com número; no Linux mostra número quando o
+  sistema deixa.
+- Nome Kabori desenhado, com as letras gordinhas que o Ian mandou, no
+  topo do computador, na abertura e no site.
+
+TELEFONE E GERAL
+- Quem viu / quem marcou no status abre subindo rapidinho e fecha
+  descendo, também no telefone.
+- Arrastar entre Conversas, Status e Chamadas um pouquinho mais lento
+  e suave.
+- Leitura sincronizada entre aparelhos: leu no computador, no telefone
+  aparece lido; leu no telefone, no computador aparece lido.
+
+============================================================
+MUDADO
+============================================================
+- K/KK de leitura bem menorzinho.
+- Abertura do aplicativo com tempo de ver as duas etapas: primeiro o
+  nome desenhado crescendo, depois a logo com o nome desenhado embaixo.
+- Atualizar no computador: dá para escolher o navegador, por exemplo
+  Chrome, em vez de cair sempre no Microsoft Edge.
+- Instalador de computador só com a barrinha de atualizando, sem
+  assistente de instalação do zero. Conta, conversas e configurações
+  ficam preservadas.
+- Fornecedor do instalador: Ian César, conhecido como Aquiles.
+
+============================================================
+BUGS TIRADOS
+============================================================
+- Armazenamento e dados abria rolado lá embaixo, na parte de Status.
+  Agora abre em cima, no começo.
+- Abertura rápida demais, só aparecia a letra e não dava tempo de ver
+  a logo depois. Agora as duas etapas aparecem com calma.
+- Leitura não sincronizava entre aparelhos da mesma conta: o servidor
+  não avisava os outros aparelhos de quem leu. Agora avisa todos.
+- Na forma de computador, a barra de baixo cobria conversas e o campo
+  de escrever podia ficar fora da tela. Ajeitado e conferido em foto
+  do aplicativo de verdade.
+- Botões da ligação vazavam para fora da telinha menor. Agora ficam
+  presos dentro dela.
+
+============================================================
+CAÇA DE BUGS ANTES DE LANÇAR
+============================================================
+- Suíte completa: 78 arquivos de teste, rodadas repetidas, 0 falhas
+  nas rodadas finais, cobrindo regressões da 1.17.6 e tudo que entrou
+  agora.
+- Foto do aplicativo de verdade no computador: grupo aberto, amigos,
+  logo acesa/apagada e ligação menorzinha conferidos olhando a tela.
+
+============================================================
+LIMITAÇÕES HONESTAS
+============================================================
+- Sem certificado pago de assinatura, o Windows pode continuar dizendo
+  "Fornecedor desconhecido" no SmartScreen, mesmo com o nome Ian César,
+  conhecido como Aquiles, nos dados do instalador.
+- No Linux, nem todo ambiente mostra número no ícone; quem manda é o
+  sistema.
+- Só o telefone e o computador do Ian provam no uso real: ligação com
+  microfone/câmera de verdade, ícone piscando na barra, atualização
+  preservando os dados e leitura sincronizada entre os aparelhos dele.
