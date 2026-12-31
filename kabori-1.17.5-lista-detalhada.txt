@@ -1,0 +1,24 @@
+KABORI 1.17.5 (beta) - LISTA DETALHADA
+30/12/2026
+
+O QUE FOI ADICIONADO
+- Lixeira em cada chamada e lixeira para apagar todo o histórico de chamadas.
+- Arrastar para o lado para trocar entre Conversas, Status e Chamadas.
+- Abertura com atrasozinho: primeiro o nome, depois logo com nome embaixo, depois abre o aplicativo.
+- Transmitir a tela também pelo telefone Android.
+
+O QUE FOI AJEITADO
+- Logo dos topos: balão laranja com K branco, igual em Conversas, Status, Chamadas e Configurações.
+- Botões do topo voltaram para o canto direito.
+- Bandeira do RN pequena ao lado do nome na prévia da cor da letra.
+- Curtir status mostra o emoji ou bandeira escolhida, não só coração.
+- Tema Brasileiro verde, amarelo vivo e azul de verdade.
+- Tocar na citação da resposta procura e destaca a mensagem original.
+- KK verde menor, com K grande e K pequenininho.
+- Fundo do perfil preenche o cartão inteiro, sem metade vazia.
+- Ícone 3D de fora cheio, sem fundo branco e sem encolher.
+- Ícone cinza na notificação, barra de status e tela bloqueada.
+- Bandeira no nome desenhada na chamada, nunca código escrito.
+- Desligar transmissão de tela sem bugar e voltar para a câmera.
+- Câmera do notebook aparecendo no telefone.
+- Desligar câmera sem tela preta do outro lado.
