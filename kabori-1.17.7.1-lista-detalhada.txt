@@ -1,0 +1,46 @@
+KABORI — BETA 1.17.7.1
+Versão de conserto da 1.17.7. Mesma versão em tudo: telefone,
+computador e web têm o mesmo número 1.17.7.1. Só a forma do
+computador é diferente, como na 1.17.7.
+
+============================================================
+BUGS TIRADOS
+============================================================
+
+COMPUTADOR / WINDOWS
+- O Kabori nem abria no computador: aparecia o erro
+  "Cannot find module './navegadores'" (erro de JavaScript no
+  processo principal). Causa: o arquivo navegadores.js, da escolha
+  de navegador para atualizar, ficou fora do pacote enviado na
+  1.17.7. Agora ele vai dentro do pacote, conferido arquivo por
+  arquivo.
+- Proteção nova: mesmo se um arquivo desses faltar um dia, o
+  Kabori abre do mesmo jeito; só a lista de navegadores da
+  atualização fica vazia, o resto funciona.
+
+TELEFONE
+- Deslizar para o lado entre Conversas, Status e Chamadas às
+  vezes travava, principalmente deslizando de novo rápido, antes
+  de a animação anterior terminar. Agora o deslize novo não
+  espera o anterior, a tela vizinha não é redesenhada à toa e o
+  movimento segue o dedo sem engasgar.
+
+============================================================
+MUDADO
+============================================================
+- Número da versão: 1.17.7.1 em tudo — telefone, computador,
+  web e site.
+- Teste novo que confere todos os arquivos que o programa do
+  computador pede contra o que entra no pacote, para arquivo
+  faltando nunca mais passar.
+- Teste novo de deslize repetido no telefone, simulando deslizar
+  várias vezes seguidas e rápido.
+
+============================================================
+ADICIONADO
+============================================================
+- Nada de recurso novo nesta versão: é só conserto da 1.17.7.
+  Tudo que a 1.17.7 trouxe continua igual: forma de computador,
+  logo sozinha ao lado dos grupos, amigos, ligação menorzinha no
+  canto, ícone piscando azul, leitura sincronizada, nome
+  desenhado e o resto da lista da 1.17.7.
