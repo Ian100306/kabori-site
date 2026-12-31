@@ -1,0 +1,51 @@
+KABORI — BETA 1.17.9
+Mesma versão em tudo: telefone, computador e web têm o mesmo
+número 1.17.9. Só a forma do computador é diferente.
+
+============================================================
+BUGS TIRADOS
+============================================================
+
+COMPUTADOR / WEB
+- Logo, nome desenhado e logo sozinha ao lado dos grupos
+  apareciam quebrados (ícone de imagem faltando) no topo e no
+  centro, e a lista de conversas não aparecia direito. Causa:
+  no servidor web as imagens não chegavam junto do aplicativo.
+  Agora o servidor restaura as imagens fiéis na subida, elas
+  carregam e a lista de conversas fica sempre visível.
+- A logo sozinha que acende/apaga estava um pouquinho acima
+  da fileira dos grupos. Alinhada certinho com os grupos.
+- Clicar na engrenagem fazia o lado/lista sumir e ficavam duas
+  engrenagens. Agora no computador tem uma só engrenagem,
+  embaixo junto do perfil, e abrir configurações não faz a
+  lista sumir.
+- Fotos dos status multiplicadas/sobrepostas na lista.
+  Agora cada status tem uma foto só, sem cobrir nome/texto.
+
+TELEFONE
+- Também ficou uma só engrenagem, em Conversas.
+
+PESSOAS
+- A mesma conta podia aparecer duas vezes na busca, nos
+  amigos e nas listas. Agora cada conta/@ aparece uma vez só.
+
+============================================================
+ADICIONADO
+============================================================
+- Status no computador: lista à esquerda (Meu status,
+  Recente, Visto) e área grande à direita; apertar num status
+  abre ele grande, não pequenininho.
+- Ligações no computador no mesmo jeito: lista à esquerda e
+  área grande à direita.
+- Alça no meio da borda do Ativo agora/Membros: arrastar
+  para o lado esconde essa parte e a conversa fica maior;
+  arrastar de volta (ou tocar na alça) mostra de novo.
+
+============================================================
+MUDADO
+============================================================
+- Número da versão: 1.17.9 em tudo — telefone, computador,
+  web e site.
+- Grupos não mudaram, além da logo alinhada ao lado deles.
+- Caça de bugs antes de lançar: suíte de 81 arquivos,
+  4 rodadas, 0 falhas.
